@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace "com.abdo.myapp"
+    namespace "com.abdo.abdoapp9cb9r"
     compileSdk 34
     defaultConfig {
-        applicationId "com.abdo.myapp"
+        applicationId "com.abdo.abdoapp9cb9r"
         minSdk 21
         targetSdk 34
-        versionCode 6
+        versionCode 7
         versionName "1.0"
     }
     buildFeatures { compose true }
