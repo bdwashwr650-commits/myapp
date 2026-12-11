@@ -1,0 +1,10 @@
+{
+  "appId": "com.abdo.myapp",
+  "appName": "Of course ",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#07030F",
+    "allowMixedContent": true
+  }
+}
