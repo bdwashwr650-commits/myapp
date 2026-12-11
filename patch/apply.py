@@ -2,12 +2,12 @@
 # بيلزق إعدادات محرر عبدو على مشروع Capacitor بعد npx cap add android
 import os, re, shutil, sys
 
-PKG = "com.abdo.myapp"
-NAME = "Of course "
+PKG = "com.abdo.abdoapp9cb9r"
+NAME = "مشروع جديد"
 VER_NAME = "1.0"
-VER_CODE = "3"
+VER_CODE = "4"
 ORIENT = ""
-PERMS = ["INTERNET","READ_EXTERNAL_STORAGE","WRITE_EXTERNAL_STORAGE","VIBRATE","WAKE_LOCK","ACCESS_FINE_LOCATION","RECORD_AUDIO","CAMERA","READ_MEDIA_IMAGES","READ_MEDIA_VIDEO","ACCESS_COARSE_LOCATION"]
+PERMS = ["INTERNET"]
 PDF = False
 BG = "#07030F"
 
