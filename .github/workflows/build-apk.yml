@@ -8,22 +8,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 17
-      - name: install
-        run: npm install
-      - name: add android
-        run: npx cap add android
-      - name: apply editor settings
-        run: python3 patch/apply.py
+      - uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: 8.7
       - name: build
-        run: cd android && chmod +x gradlew && ./gradlew assembleDebug --no-daemon
+        run: gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: app-debug
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/debug/app-debug.apk
