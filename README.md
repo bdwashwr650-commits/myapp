@@ -1,4 +1,4 @@
-# Of course 
+# مشروع جديد
 
 مشروع أندرويد معمول بمحرر عبدو.
 
@@ -16,10 +16,10 @@ cd android && ./gradlew assembleDebug
 ```
 
 ## الإعدادات اللي اتزرعت
-- الباكدج: `com.abdo.myapp` · الإصدار: 1.0 (3)
+- الباكدج: `com.abdo.abdoapp9cb9r` · الإصدار: 1.0 (4)
 - الاتجاه: حسب الجهاز
-- الأذونات: INTERNET, READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, VIBRATE, WAKE_LOCK, ACCESS_FINE_LOCATION, RECORD_AUDIO, CAMERA, READ_MEDIA_IMAGES, READ_MEDIA_VIDEO, ACCESS_COARSE_LOCATION
-- الأيقونة: مكتبة: code
+- الأذونات: INTERNET
+- الأيقونة: افتراضية
 - المخرج: APK
 
 > التوقيع: المشروع ده بيطلع نسخة موقّعة بمفتاح ديبج. لو هتنشر على Play لازم مفتاح توقيع خاص بيك.
