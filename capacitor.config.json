@@ -1,10 +1,10 @@
 {
   "appId": "com.abdo.abdoapp9cb9r",
-  "appName": "مشروع جديد",
+  "appName": "لعبة تخمين الرقم",
   "webDir": "www",
   "bundledWebRuntime": false,
   "android": {
-    "backgroundColor": "#07030F",
+    "backgroundColor": "#FFFFFF",
     "allowMixedContent": true
   }
 }

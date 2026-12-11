@@ -3,13 +3,13 @@
 import os, re, shutil, sys
 
 PKG = "com.abdo.abdoapp9cb9r"
-NAME = "مشروع جديد"
+NAME = "لعبة تخمين الرقم"
 VER_NAME = "1.0"
-VER_CODE = "4"
+VER_CODE = "8"
 ORIENT = ""
-PERMS = ["INTERNET"]
+PERMS = ["INTERNET","ACCESS_NETWORK_STATE","ACCESS_WIFI_STATE","ACCESS_FINE_LOCATION","ACCESS_COARSE_LOCATION","READ_MEDIA_VIDEO","READ_MEDIA_IMAGES","RECORD_AUDIO","CAMERA","READ_EXTERNAL_STORAGE","WRITE_EXTERNAL_STORAGE"]
 PDF = False
-BG = "#07030F"
+BG = "#FFFFFF"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 AND = os.path.join(os.path.dirname(HERE), "android")
